@@ -89,7 +89,7 @@ function checkCin(input: string, value: string): Result {
 
 export function checkNumber(input: string): Result {
   const value = input.trim().toUpperCase();
-  const looksLikeLlp = value.includes("-") || value.length <= 10;
+  const looksLikeLlp = value.length <= 12;
   return looksLikeLlp ? checkLlp(input, value) : checkCin(input, value);
 }
 
